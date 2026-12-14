@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TruthLensAI | Intelligent News Analysis</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="brand">TruthLens<span>AI</span></div>
+    <div class="nav-label">Intelligent News Analysis</div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div class="eyebrow">
+            AI-POWERED NEWS CLASSIFICATION
+        </div>
+
+        <h1>Analyze News with Artificial Intelligence</h1>
+
+        <p>
+            Explore news credibility patterns using Natural
+            Language Processing and Machine Learning.
+        </p>
+
+        <div class="tags">
+            <span>Machine Learning</span>
+            <span>NLP</span>
+            <span>TF-IDF</span>
+            <span>Logistic Regression</span>
+        </div>
+    </section>
+
+    <section class="stats">
+        <article class="stat">
+            <small>Dataset Test Accuracy</small>
+            <strong>98.41%</strong>
+        </article>
+
+        <article class="stat">
+            <small>Test Articles</small>
+            <strong>7,729</strong>
+        </article>
+
+        <article class="stat">
+            <small>Classification</small>
+            <strong>Binary</strong>
+        </article>
+
+        <article class="stat">
+            <small>Model</small>
+            <strong>ML + NLP</strong>
+        </article>
+    </section>
+
+    <section class="panel">
+
+        <h2>News Article Analyzer</h2>
+
+        <p>
+            Paste an English news article below to analyze
+            its language patterns.
+        </p>
+
+        <label for="news-text">News content</label>
+
+        <textarea
+            id="news-text"
+            rows="10"
+            maxlength="20000"
+            placeholder="Paste your news article here..."
+        ></textarea>
+
+        <div class="input-info">
+            <span id="word-count">0 words</span>
+            <span id="char-count">0 / 20000 characters</span>
+        </div>
+
+        <div class="actions">
+
+            <button id="analyze-button" class="primary">
+                Analyze News
+            </button>
+
+            <button id="sample-button" class="secondary">
+                Load Sample
+            </button>
+
+            <button id="clear-button" class="secondary">
+                Clear Text
+            </button>
+
+        </div>
+
+        <p id="message" role="status"></p>
+
+    </section>
+
+    <section id="results" class="panel" hidden>
+
+        <div class="result-header">
+            <h2>Analysis Results</h2>
+            <span id="prediction-badge"></span>
+        </div>
+
+        <div class="confidence-card">
+            <small>Model Confidence</small>
+            <h1 id="confidence">0%</h1>
+            <p id="explanation"></p>
+        </div>
+
+        <h3>Classification Probabilities</h3>
+
+        <div class="probability">
+            <div class="probability-label">
+                <span>Likely Fake</span>
+                <strong id="fake-value">0%</strong>
+            </div>
+
+            <div class="progress-track">
+                <div id="fake-bar" class="fake-bar"></div>
+            </div>
+        </div>
+
+        <div class="probability">
+            <div class="probability-label">
+                <span>Likely Real</span>
+                <strong id="real-value">0%</strong>
+            </div>
+
+            <div class="progress-track">
+                <div id="real-bar" class="real-bar"></div>
+            </div>
+        </div>
+
+        <div class="disclaimer" id="disclaimer">
+            This prediction is not independent fact verification.
+        </div>
+
+    </section>
+
+    <section class="panel">
+
+        <h2>How TruthLensAI Works</h2>
+
+        <div class="algorithm-grid">
+
+            <article>
+                <span>01</span>
+                <h3>Text Processing</h3>
+                <p>
+                    Processes news content for machine
+                    learning analysis.
+                </p>
+            </article>
+
+            <article>
+                <span>02</span>
+                <h3>TF-IDF Vectorization</h3>
+                <p>
+                    Converts text into numerical features
+                    based on word importance.
+                </p>
+            </article>
+
+            <article>
+                <span>03</span>
+                <h3>Logistic Regression</h3>
+                <p>
+                    Classifies news using patterns learned
+                    from labeled training articles.
+                </p>
+            </article>
+
+            <article>
+                <span>04</span>
+                <h3>Prediction Analysis</h3>
+                <p>
+                    Displays predicted labels and model
+                    probability scores.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="panel">
+
+        <h2>Model Evaluation</h2>
+
+        <div class="evaluation-grid">
+
+            <article>
+                <small>Accuracy</small>
+                <strong>98.41%</strong>
+            </article>
+
+            <article>
+                <small>Correct Predictions</small>
+                <strong>7,606</strong>
+            </article>
+
+            <article>
+                <small>Incorrect Predictions</small>
+                <strong>123</strong>
+            </article>
+
+        </div>
+
+        <p>
+            These results are based on the held-out test
+            dataset and do not guarantee real-world
+            fact-checking accuracy.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    TruthLensAI &copy; 2026 |
+    Artificial Intelligence & Machine Learning Project
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}">
+</script>
+
+</body>
+</html>
